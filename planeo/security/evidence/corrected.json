@@ -1,0 +1,241 @@
+{
+  "ticket": "VOTE-18",
+  "requirement": "Show which Vote build is running and which release checks still need evidence before human review.",
+  "crew": "demo-website",
+  "repository": "planeodev/docker-voting-app-example",
+  "manifest": {
+    "workload": {
+      "ready": true,
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09"
+    },
+    "candidate": {
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+      "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91"
+    },
+    "sbom": {
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+      "format": "SPDX-2.3",
+      "ref": "SBOM-18"
+    },
+    "build": {
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+      "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91",
+      "ref": "BUILD-18"
+    },
+    "remediation": {
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+      "advisory": "CVE-DEMO-001",
+      "status": "fixed",
+      "ref": "FIX-18"
+    },
+    "tests": {
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+      "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91",
+      "result": "passed",
+      "ref": "TEST-18"
+    },
+    "approval": {
+      "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+      "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91",
+      "reviewer": "human.demo",
+      "decision": "approved",
+      "ref": "PR-18"
+    }
+  },
+  "checks": [
+    {
+      "id": "readiness",
+      "role": "k8s",
+      "title": "Workload readiness",
+      "status": "pass",
+      "evidence": "Vote reports ready.",
+      "action": ""
+    },
+    {
+      "id": "image",
+      "role": "k8s",
+      "title": "Image identity",
+      "status": "pass",
+      "evidence": "The reported workload matches the candidate image digest (sha256:ac09ac09ac09\u2026).",
+      "action": ""
+    },
+    {
+      "id": "sbom",
+      "role": "docker",
+      "title": "Software bill of materials",
+      "status": "pass",
+      "evidence": "SBOM-18 lists an SPDX inventory for this image.",
+      "action": ""
+    },
+    {
+      "id": "provenance",
+      "role": "docker",
+      "title": "Build provenance",
+      "status": "pass",
+      "evidence": "BUILD-18 links the image to the candidate revision.",
+      "action": ""
+    },
+    {
+      "id": "remediation",
+      "role": "docker",
+      "title": "CVE-DEMO-001 remediation",
+      "status": "pass",
+      "evidence": "FIX-18 marks CVE-DEMO-001 fixed for this image.",
+      "action": ""
+    },
+    {
+      "id": "tests",
+      "role": "github",
+      "title": "Release tests",
+      "status": "pass",
+      "evidence": "TEST-18 reports passing tests for this build.",
+      "action": ""
+    },
+    {
+      "id": "approval",
+      "role": "github",
+      "title": "Pull request review",
+      "status": "pass",
+      "evidence": "PR-18 records PR approval by human.demo for this build.",
+      "action": ""
+    }
+  ],
+  "gaps": [],
+  "summary": "All seven evidence checks match the supplied claims. A human must decide on release.",
+  "status": "review",
+  "human_hold": true,
+  "deployed": false,
+  "handoffs": [
+    {
+      "step": 1,
+      "role": "principal",
+      "to": "k8s",
+      "depends_on": [],
+      "check_ids": [],
+      "summary": "VOTE-18 \u00b7 Compare Vote readiness and workload identity with the candidate."
+    },
+    {
+      "step": 2,
+      "role": "principal",
+      "to": "docker",
+      "depends_on": [],
+      "check_ids": [],
+      "summary": "VOTE-18 \u00b7 Review the inventory, build and declared remediation."
+    },
+    {
+      "step": 3,
+      "role": "k8s",
+      "to": "github",
+      "depends_on": [
+        1
+      ],
+      "check_ids": [
+        "readiness",
+        "image"
+      ],
+      "summary": "Vote reports ready. The reported workload matches the candidate image digest (sha256:ac09ac09ac09\u2026)."
+    },
+    {
+      "step": 4,
+      "role": "docker",
+      "to": "github",
+      "depends_on": [
+        2
+      ],
+      "check_ids": [
+        "sbom",
+        "provenance",
+        "remediation"
+      ],
+      "summary": "SBOM-18 lists an SPDX inventory for this image. BUILD-18 links the image to the candidate revision. FIX-18 marks CVE-DEMO-001 fixed for this image."
+    },
+    {
+      "step": 5,
+      "role": "github",
+      "to": "principal",
+      "depends_on": [
+        3,
+        4
+      ],
+      "check_ids": [
+        "tests",
+        "approval"
+      ],
+      "summary": "TEST-18 reports passing tests for this build. PR-18 records PR approval by human.demo for this build."
+    },
+    {
+      "step": 6,
+      "role": "principal",
+      "to": "de",
+      "depends_on": [
+        5
+      ],
+      "check_ids": [],
+      "summary": "All seven evidence checks match the supplied claims. A human must decide on release."
+    },
+    {
+      "step": 7,
+      "role": "de",
+      "to": "human",
+      "depends_on": [
+        6
+      ],
+      "check_ids": [],
+      "summary": "The PR review is recorded. Please decide whether the evidence supports a separate release request."
+    }
+  ],
+  "profile": "planeo.vote.review.v1",
+  "run_id": "92126bcc-c59b-4c28-9aa3-f1c31994be89",
+  "public_key": "duFyCM3bIve4x58SmZx8TcF7tFbauLp5PC+QwUtYQHk=",
+  "receipts": [
+    {
+      "step": 1,
+      "role": "principal",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "digest": "1293d001e37ece48705e54f7686e24612673fdba139556074b4a0293b5f43e32",
+      "signature": "YPe6y0hed9RwS2A6ISOuExow8PJ9ZfW6FHM3+RdZT7yH3WjCBHPdwTZkaL/RgRfFDTvP5dz3FKrY10w5qHYZBg=="
+    },
+    {
+      "step": 2,
+      "role": "principal",
+      "previous": "1293d001e37ece48705e54f7686e24612673fdba139556074b4a0293b5f43e32",
+      "digest": "04810378ce43c3a3a379297b02b81da391ad123dfc3a657b8ca4f952d45437b7",
+      "signature": "cXbhhimhRCUCBKxZGOLJ/QNWltsIf4APjRv96l91y3dkQJe2pb4i6V8EieA/ExdngkDh5KmKJPWhTIRuRXgeCw=="
+    },
+    {
+      "step": 3,
+      "role": "k8s",
+      "previous": "04810378ce43c3a3a379297b02b81da391ad123dfc3a657b8ca4f952d45437b7",
+      "digest": "ee8151394c1242c5aa7c82bef41e3a6d8ab30e9cd8813c3e80a27b6a7c1b0541",
+      "signature": "TGFt5Z0AzqlYuF8h/EQJj+JmkpyXRkjAnFFoY7lXhv2W8oT2J+e3K3SWVmeJlKC+hDnOp1oQ7nvfvRORi06EBQ=="
+    },
+    {
+      "step": 4,
+      "role": "docker",
+      "previous": "ee8151394c1242c5aa7c82bef41e3a6d8ab30e9cd8813c3e80a27b6a7c1b0541",
+      "digest": "c35d926ed851dc3fc8a40d8f81d181b565e0132c5418db8df3cec81beb1c21eb",
+      "signature": "3YUeTp9j2nIr80RDnNloiJRG24F2QsgwYfxJ33m2fZFFsIiXB5S5fAtKksurQmFiQnnpfndaJglo2ZpCEF9OCQ=="
+    },
+    {
+      "step": 5,
+      "role": "github",
+      "previous": "c35d926ed851dc3fc8a40d8f81d181b565e0132c5418db8df3cec81beb1c21eb",
+      "digest": "d8c792570c6003d355939f850d71228e009a6d3424008f278b4376b2fbd1eb64",
+      "signature": "KGkZtCDyqRzXuWm9l0Wr1mM55uO4633tFnSLkm8s+zjuz2dS63ykIr5tyXmmvaRT5yJQKqbheUdT57RVvepEAw=="
+    },
+    {
+      "step": 6,
+      "role": "principal",
+      "previous": "d8c792570c6003d355939f850d71228e009a6d3424008f278b4376b2fbd1eb64",
+      "digest": "15010af3a1462e0467faa4e351beaa50ec2c2f47917028a0ef0efdb654f9a777",
+      "signature": "I1i6Oe8UabnEZqh4Q1pCX46FYi1ghbbyd4h14p7U9wM5oP7172M5hfwvlfYe5iMSDebbeJVzbHPJzfnQX/xdBA=="
+    },
+    {
+      "step": 7,
+      "role": "de",
+      "previous": "15010af3a1462e0467faa4e351beaa50ec2c2f47917028a0ef0efdb654f9a777",
+      "digest": "3fc4d2a3f90d4cf68077023da261ceec80301eee5d25986bcdfba393cf8ae1c3",
+      "signature": "jhoAciTOT2bI9qnSXRe8vdUPgnh6aeHBALsvsyer1w6VBxBACoRjeMbtwJNjiSd3DBwVZpKl8ZZjlV1pEpJFCg=="
+    }
+  ]
+}

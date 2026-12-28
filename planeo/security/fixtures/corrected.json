@@ -1,0 +1,39 @@
+{
+  "workload": {
+    "ready": true,
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09"
+  },
+  "candidate": {
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+    "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91"
+  },
+  "sbom": {
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+    "format": "SPDX-2.3",
+    "ref": "SBOM-18"
+  },
+  "build": {
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+    "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91",
+    "ref": "BUILD-18"
+  },
+  "remediation": {
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+    "advisory": "CVE-DEMO-001",
+    "status": "fixed",
+    "ref": "FIX-18"
+  },
+  "tests": {
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+    "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91",
+    "result": "passed",
+    "ref": "TEST-18"
+  },
+  "approval": {
+    "digest": "sha256:ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09ac09",
+    "revision": "ad91ad91ad91ad91ad91ad91ad91ad91ad91ad91",
+    "reviewer": "human.demo",
+    "decision": "approved",
+    "ref": "PR-18"
+  }
+}

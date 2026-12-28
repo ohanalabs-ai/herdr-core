@@ -1,0 +1,9 @@
+{
+  "workload": {
+    "ready": true
+  },
+  "remediation": {
+    "advisory": "CVE-DEMO-001",
+    "status": "open"
+  }
+}

@@ -1,0 +1,4 @@
+proof/*.sse -text -diff
+catalog/gallery.json -text -diff
+catalog/inventory.csv -text
+web/*.svg -text

@@ -1,0 +1,16 @@
+providers:
+  openAI:
+    model: gpt-4.1-mini
+    config:
+      baseUrl: http://legacy-model.kagent.svc.cluster.local:8080/v1
+      apiFormat: chatCompletions
+substrateWorkerPool:
+  create: true
+  name: kagent-default
+  sandboxClass: gvisor
+harnesses:
+  enabled: true
+  claude:
+    enabled: false
+  codex:
+    enabled: false

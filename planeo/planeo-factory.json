@@ -1,0 +1,11 @@
+{
+  "id":"root", "type":"row", "theme":"graphite", "background":"#102025", "padding":[6,6], "font_size":15, "gap":7,
+  "colors":{"background":"#0e1e21","chrome":"#193339","foreground":"#f1faf6","muted":"#aac6c2","terminal_foreground":"#eaf6f0","hover":"#305153","accent":"#a2edc0"},
+  "children":[
+    {"id":"crew","type":"block","size":{"px":464},"content":{"mod":"planeo-factory"}},
+    {"id":"terminals","type":"column","gap":6,"children":[
+      {"id":"sessions","type":"block","size":{"px":40},"window_drag":true,"content":{"mod":"terminals-bar"}},
+      {"id":"desk","type":"block","content":{"tab":"active","pane":{"lone":true,"gap":7,"radius":9,"background":"#101e23","header":{"content":{"mod":"terminals-pane"},"height":34},"focus":{"width":1,"color":"#669c8b"}}}}
+    ]}
+  ]
+}

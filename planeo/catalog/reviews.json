@@ -1,0 +1,864 @@
+{
+  "mod:runkids/skillshare:herdr/skillshare-mod": {
+    "headCommit": "5c5b7f949e87acc429968e11d7d5d9a6c19af832",
+    "recipeSha256": "9a6c3869309df3f795cc8431b8b2f4af09b3e0ef5439f7d77567b86f8a714025",
+    "roles": [
+      "dev",
+      "platform"
+    ],
+    "flags": [
+      "exec",
+      "supply-chain"
+    ],
+    "note": "The model launches skillshare audit on staged folders. Review the exact artifact separately and disable global or cross-machine sync for a pilot.",
+    "source": "herdr/skillshare-mod/mods/skillshare/model.js",
+    "sourceSha256": "a1c8b4f3f4c7eb774958f1c1dbcf58f659a4b759def2230eb784fc025c5700cb"
+  },
+  "mod:quaresc/cockpit:packages/browser": {
+    "headCommit": "cd37b48b16482b5ddd28d35716d98f8b5d6a5086",
+    "recipeSha256": "69c52758c7719b242518b444ec1063d8bda10f0a84ff66d4f5884dc4516e4bd6",
+    "roles": [
+      "dev",
+      "visual"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "The Chromium panel can send a selected element and note to the agent. Require a separate browser profile per crew and exclude session cookies from feedback.",
+    "source": "packages/browser/mods/cockpit-browser/web.js",
+    "sourceSha256": "e9158004b5348411fc8c21e00c410d7315d097b5bd88186dad3ad6753e857dc2"
+  },
+  "mod:quaresc/cockpit:packages/hub": {
+    "headCommit": "cd37b48b16482b5ddd28d35716d98f8b5d6a5086",
+    "recipeSha256": "ca4ad900a58da26042fbbc19c387e6cee60adccd3490b5cbe38162457bf651d3",
+    "roles": [
+      "leadership",
+      "dev",
+      "code"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "One hub combines PRs, tickets, runbooks and mail. Start with issue metadata and keep personal mail and calendars out of the shared view.",
+    "source": "packages/hub/mods/cockpit-hub/feed.js",
+    "sourceSha256": "37d4bfeea0e940e87f20401e70f47dad7fd8bfa185235a93df8f3a60d39b5f17"
+  },
+  "mod:quaresc/cockpit:packages/review": {
+    "headCommit": "cd37b48b16482b5ddd28d35716d98f8b5d6a5086",
+    "recipeSha256": "120991e3b745f5893605a628b5abd26a3e190dcf95b1d448a9b5a2d3375163c7",
+    "roles": [
+      "code",
+      "handoff"
+    ],
+    "flags": [
+      "network",
+      "sends-input"
+    ],
+    "note": "Line comments are batched into one message for the selected agent. Verify target and revision before sending and keep GitHub approval separate.",
+    "source": "packages/review/mods/cockpit-review/sendto.js",
+    "sourceSha256": "f96ca9164830f27e4439fa473fbe54ed0fdd0adfd337d6ee7eb190628e382bad"
+  },
+  "mod:quaresc/cockpit:packages/show": {
+    "headCommit": "cd37b48b16482b5ddd28d35716d98f8b5d6a5086",
+    "recipeSha256": "dc035b287700014b832cf608f0000be508e06106dffe7e4e451bed5a11e67aa4",
+    "roles": [
+      "generated-ui",
+      "visual"
+    ],
+    "flags": [
+      "network",
+      "sends-input"
+    ],
+    "note": "show.js renders charts, tables and Mermaid views by session, with replies. The hub and remote image fetches create separate trust boundaries.",
+    "source": "packages/show/mods/cockpit-show/show.js",
+    "sourceSha256": "be210be14143012660f6c4fc4b4a6f86b3383704c187e1d52be27ef9a86c205b"
+  },
+  "mod:kccarlos/herdr-sheepdog:gallery/factory": {
+    "headCommit": "bc5bb38a5e2e8cf5eb519b82dafa15d1235d266b",
+    "recipeSha256": "5e56101f749c3c8f5c84349184b51a0f9e1a114c3480570b790b55965f62d3d3",
+    "roles": [
+      "kanban",
+      "leadership",
+      "handoff"
+    ],
+    "flags": [
+      "exec",
+      "network",
+      "write"
+    ],
+    "note": "Factory and voice share identical main.js bytes at this revision. The recipe describes daemon-driven planning and merges. Verify the daemon separately and retain branch protection.",
+    "source": "gallery/factory/mods/sheepdog-factory/main.js",
+    "sourceSha256": "0c9b6e0a22dcdb12540d9af57d6ba73503bc373d72142120e5dd64ba30f737a5"
+  },
+  "mod:kccarlos/herdr-sheepdog:": {
+    "headCommit": "bc5bb38a5e2e8cf5eb519b82dafa15d1235d266b",
+    "recipeSha256": "975a834c090f7f83dae031d2ed68b0e45d6615c1dad2219b25c79506eeaea8f1",
+    "roles": [
+      "handoff",
+      "leadership"
+    ],
+    "flags": [
+      "network",
+      "session-data",
+      "sends-input"
+    ],
+    "note": "The panel observes the daemon event stream and controls the active voice session without taking its WebSocket. Require explicit microphone consent and authenticate the daemon.",
+    "source": "mods/sheepdog/main.js",
+    "sourceSha256": "0c9b6e0a22dcdb12540d9af57d6ba73503bc373d72142120e5dd64ba30f737a5"
+  },
+  "mod:dougcunha/herdr-mods:handoff-app": {
+    "headCommit": "aaaeda5782c6f30168d3dd9da76ecab290a9f76d",
+    "recipeSha256": "aeb437d764ba43b69e8eb1fe78b1d91dee799c26618705a62dca049002055e7e",
+    "roles": [
+      "handoff",
+      "dev"
+    ],
+    "flags": [
+      "exec",
+      "network",
+      "session-data"
+    ],
+    "note": "launch.js passes the document by path and can copy it to another machine before starting a worktree. Preview and redact the document, authorize the recipient and expire both copies.",
+    "source": "handoff-app/mods/handoff/launch.js",
+    "sourceSha256": "0b5f3bbe5db757d1d41874c8d165520149e98190aa725d0b28cad1416c0e353c"
+  },
+  "mod:lukachi/openGPUI:gallery/opengpui": {
+    "headCommit": "5edb9ad9ed7a2155249ebef5a9a576e8c7a2b52f",
+    "recipeSha256": "0c084798a6bf39fbce83c62438dd12872c13b2801d2b31d9e1de7bbff43f797b",
+    "roles": [
+      "generated-ui",
+      "visual"
+    ],
+    "flags": [
+      "network",
+      "sends-input",
+      "session-data"
+    ],
+    "note": "The .oui file drives native OpenUI Lang components. The recipe allows images under home, remote image downloads and hc send. Restrict file roots and strip actions."
+  },
+  "mod:imaknas/brunna:integrations/herdr": {
+    "headCommit": "c9bbca3336bfcfa00b08d196ca03a928e95ad052",
+    "recipeSha256": "aba7bd701adc00b1d105a565ef28389079df8a75f94a3c9499dc1bf337d41552",
+    "roles": [
+      "leadership",
+      "domain"
+    ],
+    "flags": [
+      "exec",
+      "session-data"
+    ],
+    "note": "The panel polls brunna glance JSON once a minute for project and mailbox summaries. Publish only scoped counts and show the age of the latest successful read.",
+    "source": "integrations/herdr/mods/brunna/main.js",
+    "sourceSha256": "d5afb415e03f427a14821fe779fbfb044586ca297c7098b188095525d365878d"
+  },
+  "mod:dotoridot/paper-trade:paper-trade": {
+    "headCommit": "fd3ca6860d75ef0800aeef63d8f14e31eeba37db",
+    "recipeSha256": "ea1f28fdfdac32005b8cbd75c8ee4278dbc1f2a3a0765da82ce500607dbe24ec",
+    "roles": [
+      "domain",
+      "visual"
+    ],
+    "flags": [
+      "exec",
+      "network",
+      "write"
+    ],
+    "note": "A paper ledger and market-session clock drive optional automation. Reuse the paper-only workflow pattern with synthetic quotes. Exclude trading credentials and external orders.",
+    "source": "paper-trade/mods/paper-trade/main.js",
+    "sourceSha256": "57a189ef9f62c7bdbd51068fcb1a81ca3732d492c84b78ce9d136fe534f09ceb"
+  },
+  "mod:boraeresici/security-audit-kit:herdr/security-audit-kit": {
+    "headCommit": "86071d484636ba18c1649f46283afcbade563968",
+    "recipeSha256": "f9fbb8f8023dbfe06b6c8d41f8f73c1ff0ef12aadd9794d5396eff1ac9bec44b",
+    "roles": [
+      "security",
+      "code"
+    ],
+    "flags": [
+      "exec",
+      "network"
+    ],
+    "note": "The panel references a findings summary and a kit manifest guard. For the pilot import a redacted report at a known commit and omit all launch and update actions.",
+    "source": "herdr/security-audit-kit/mods/security-audit-kit/main.js",
+    "sourceSha256": "1af9266ee95e9c8f09b86f76ff9fcbaa63cc500ac54d520512eebd1400601dcf"
+  },
+  "mod:brig-sh/herdr-brig-mod:": {
+    "headCommit": "5168aa5bfc7e50ae55dd7f57a0b8d0dcb0245ec5",
+    "recipeSha256": "45eb2820ded6a32710d7510bb1ae509d966f75975ac2b677cc5fa34c3f02e1cb",
+    "roles": [
+      "platform",
+      "security"
+    ],
+    "flags": [
+      "exec"
+    ],
+    "note": "The recipe provisions per-agent Brig microVMs via helpers. Compare isolation and restart behavior separately from KIND or gVisor. Require independently reviewed policy and mounts.",
+    "source": "mods/brig-new/main.js",
+    "sourceSha256": "5933755e8e4a24a03554b8ac38894dfb936eff7afbe232ed46a1baf0a049de63"
+  },
+  "mod:cris-achiardi/herdr-mods:figma-bridge": {
+    "headCommit": "d87026546692b779267f1d1a9af67ed6aae61edd",
+    "recipeSha256": "91575e4cb7ea5f3a44ca73d531d7569fee44b34dfe1b6aa2ce72c2a9bbdb32dc",
+    "roles": [
+      "domain",
+      "visual"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "The Figma bridge correlates sessions and files using a local probe. Fallback to the active file may misattribute edits. Require an explicit file key and user authorization.",
+    "source": "figma-bridge/mods/figma-bridge/probe.cjs",
+    "sourceSha256": "756a8a382cb2caff5d436988c48a2ded2bb9efa08b8412198d0686d20f63e998"
+  },
+  "mod:shentry/herdr-swarm:": {
+    "headCommit": "743b4d004275737c536389d9c80d315cb6d23206",
+    "recipeSha256": "974ae36ad4c72cf680b1afc86c2e87a98422ef2b4072ebc40a778234f1a635b0",
+    "roles": [
+      "handoff",
+      "leadership",
+      "dev"
+    ],
+    "flags": [
+      "exec",
+      "session-data",
+      "sends-input"
+    ],
+    "note": "The swarm UI references a Python helper for mixed harnesses and the recipe specifies shared SQLite state. Require separate crew stores and an explicit recipient for messages.",
+    "source": "mods/swarm/main.js",
+    "sourceSha256": "1ce3c8b85b81800043e2497a56854f4762890a734638fe4100bf7c5c367532be"
+  },
+  "mod:jchen0824/herdr-mods:kube": {
+    "headCommit": "232363b54d953c2fcab684d8530bdb369c30f3bd",
+    "recipeSha256": "427c9d9525fde6cdb5657689221a6aa58db72ea18212bb6abd425b615f8ac2eb",
+    "roles": [
+      "platform",
+      "dev"
+    ],
+    "flags": [
+      "exec",
+      "session-data"
+    ],
+    "note": "kube.js uses synthetic demo contexts and otherwise constructs kubectl arguments. Start with fixtures and later use one namespace, read-only RBAC and redacted pod logs.",
+    "source": "kube/mods/kube/kube.js",
+    "sourceSha256": "ca11fd9313236865f446a6912a7e9192e3d919471f3b790179caea9a269a1222"
+  },
+  "mod:martinek/herdr-agent-gallery:": {
+    "headCommit": "d57c6217728974b73776be2a2297073de041f11f",
+    "recipeSha256": "8c64de9b60483f33dbc7cf28b06a419857b1c664c6c82f49a5c96b29004488c5",
+    "roles": [
+      "visual",
+      "dev"
+    ],
+    "flags": [
+      "session-data",
+      "write"
+    ],
+    "note": "A local cache and index associate images with terminals. Screenshots may contain private data. Enforce per-crew access and purge previews on revocation.",
+    "source": "mods/agent-gallery/main.js",
+    "sourceSha256": "dc44a7de5f2b4a7262da424954a668939a6c43e5efb584caacb27df29e221cb3"
+  },
+  "mod:lunaticscode/agent-prism:": {
+    "headCommit": "3f813d9e4870583c09bdf9967e3b93a6c535a50b",
+    "recipeSha256": "7356c1f77465c5e498cda7df9a4ea10fd0cbc3492c93abbeed9f114a9e236ebd",
+    "roles": [
+      "leadership",
+      "visual"
+    ],
+    "flags": [
+      "session-data",
+      "write"
+    ],
+    "note": "The team tree combines terminals with files under the Claude agent-prism runs directory. Require stable IDs and a separate Codex event adapter before comparing harnesses.",
+    "source": "mods/agent-prism/main.js",
+    "sourceSha256": "064f8e8703b11504656f58a6d7d4037118b3bb02520a559450421c2bb93fa641"
+  },
+  "mod:saefty/herdr-corgi-pr-review:": {
+    "headCommit": "2de8a3ac51fd00c072d2e413cdfff2858f8cd2e2",
+    "recipeSha256": "1bfa35cf6e8acab6b1ad2bfd90849696e7436fc026e5b1d5af68c1f80392f7d6",
+    "roles": [
+      "code",
+      "security"
+    ],
+    "flags": [
+      "exec",
+      "network",
+      "write"
+    ],
+    "note": "The review recipe layers changes by intent and risk and supports gh or glab. Custom command harnesses lack the described Claude restrictions. Keep posting disabled.",
+    "source": "mods/pr-review/host.js",
+    "sourceSha256": "095c49ad63c3fa81b1c901654f215f41da8b031b75ef560bc1982e2dd3cac915"
+  },
+  "mod:jellespijker/herdr-kanban:": {
+    "headCommit": "135cb256edae6bbd2b23cc8324e05456a05c6351",
+    "recipeSha256": "ae35c74018986456b35a01129f8fbd3e0d155f6b2f0b77e1697c4d9b1b056fc2",
+    "roles": [
+      "kanban",
+      "leadership"
+    ],
+    "flags": [
+      "exec",
+      "write"
+    ],
+    "note": "The ticket inspector shows upstream dependency locks and a cross-repository briefing. Snapshot dependencies at the issue revision and keep agent summaries distinct from verified facts.",
+    "source": "mods/herdr-kanban/main.js",
+    "sourceSha256": "e9e1c9b8e5e40a61a88e04fe2e6db2f21a1fe6e51aaf21e7c529a75641727db2"
+  },
+  "mod:duartecaldascardoso/caldas-stack:kanban-md": {
+    "headCommit": "7e94598972bffa62682d9b8e360f0307950dedbe",
+    "recipeSha256": "ed80966df803b2695c69172104e9f3d7698a9272e0fccdb19a6f6be57b058069",
+    "roles": [
+      "kanban",
+      "code",
+      "dev"
+    ],
+    "flags": [
+      "exec",
+      "write",
+      "network"
+    ],
+    "note": "Markdown cards include a branch-to-PR action and repository notes. Require explicit push approval and bind each card to a worktree and commit.",
+    "source": "kanban-md/mods/kanban-md/git.js",
+    "sourceSha256": "d3a57e621b2c857ab3118851580625dcfebe4880b7dd142e690b9df05a57371f"
+  },
+  "mod:MarkVDD/herdr-tools:mods/agents-handoff": {
+    "headCommit": "d93cf139f032e00da446ac63d475de808ed59540",
+    "recipeSha256": "cea01848f8ccfa2c9c6d78d67c39c9b1bf4db47b7992ba7170bee845b390ad8b",
+    "roles": [
+      "handoff"
+    ],
+    "flags": [
+      "exec",
+      "sends-input",
+      "session-data"
+    ],
+    "note": "An agent writes a temporary handoff and starts OpenCode. The fallback chooses a recent file. Require an exact document ID and digest to avoid crossing concurrent handoffs.",
+    "source": "mods/agents-handoff/mods/agents-handoff/main.js",
+    "sourceSha256": "32400e18de6206f717b567ba2c10c9d3b9c369e8a0cefcfdebd4053fce5aa38d"
+  },
+  "mod:armedi/herdr-mods:agent-graph": {
+    "headCommit": "6e38b0d72500f496f31da03176b3e09b4e3e64fd",
+    "recipeSha256": "ca972592603983388a39636c6ee3b9757706015c760f9a38a21bf5668cf12380",
+    "roles": [
+      "leadership",
+      "visual",
+      "dev"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The refresh loop combines terminal snapshots and history. Show missing parents and stale sessions explicitly. A spawn tree alone cannot prove task dependencies.",
+    "source": "agent-graph/mods/agent-graph/live.js",
+    "sourceSha256": "cbfcff0069f0eeb230a8d95df240c388d1f7b16bbf2775c8f4b9fb88b7d854a1"
+  },
+  "mod:iyk2h/herdr-approvals:": {
+    "headCommit": "858faf004f3890402b56d306060c19de687910bc",
+    "recipeSha256": "f008c2c77595f2f2ff5575dbc2292988950f1fbb53317d76589fe6f57f6fe002",
+    "roles": [
+      "security",
+      "handoff"
+    ],
+    "flags": [
+      "sends-input"
+    ],
+    "note": "The Codex UI exposes manual approval and an automatic toggle. Local English permission menus limit portability. Reject timed approval and require a distinct human decision.",
+    "source": "mods/approvals/main.js",
+    "sourceSha256": "90acaa5ae7043be1fa6c8e837f36aecd04c76f7126fee3506bef4c5beab73aa7"
+  },
+  "mod:RomainBdt/herdr-board:herdr-board": {
+    "headCommit": "3e3c6d1e627f195e46ef1edfa97b44011dd7ee29",
+    "recipeSha256": "677594dab5cd3aed035673658f29f7d8f1e0db6b3725c963c4d22be1ef5a75a4",
+    "roles": [
+      "kanban",
+      "dev"
+    ],
+    "flags": [
+      "exec",
+      "write"
+    ],
+    "note": "Cards map to Markdown and Claude worktrees. The panel accepts per-machine CLI paths. Allowlist the executable and test concurrent branch creation before sharing a board.",
+    "source": "herdr-board/mods/herdr-board/main.js",
+    "sourceSha256": "588fedfe5a51ccf8b543f3c9cc2c8d884af196b90024aadbcf09170dfedfaecb"
+  },
+  "mod:haowjy/openui-dashboard:": {
+    "headCommit": "76328fc72b5304dab16cb21ec9cb40a1f3471087",
+    "recipeSha256": "ca549e710b3097f398fb8288fddde577747a31da170721f56883f4c225b1fc3a",
+    "roles": [
+      "generated-ui",
+      "visual"
+    ],
+    "flags": [
+      "exec",
+      "sends-input"
+    ],
+    "note": "The coordinator resolves inline command queries unless agentCommands is false. Set it false, deny liveTools and allow only validated display blocks. No AG-UI transport was demonstrated.",
+    "source": "mods/openui-dashboard/coordinator.js",
+    "sourceSha256": "7293c41f7205ffbf12024fea18e1e8a7d97d4c274f80861e94e3592bf5625959"
+  },
+  "mod:esharif20/herdr-software-factory:herdr/herdr-team": {
+    "headCommit": "d7fbfa44411f6d65f9ebf8027c57507c7a1d9af9",
+    "recipeSha256": "aa7da726e88712257dd4d119a6879bba9ba47a980a0b030f6824be8ce3c20605",
+    "roles": [
+      "leadership",
+      "kanban",
+      "handoff"
+    ],
+    "flags": [
+      "exec",
+      "write"
+    ],
+    "note": "The panel presents ticket and session views. The recipe launches just a Claude Lead until a ticket needs a seat. Validate templates separately and provide a Codex adapter.",
+    "source": "herdr/herdr-team/mods/orchestration/main.js",
+    "sourceSha256": "08d80b1015f1e8855850554351ad508ea760b1f7f1cf39869eb576bdae4f5f34"
+  },
+  "mod:Cerbrus/herdr-mods:pr-inbox": {
+    "headCommit": "4f3bd0ffc27c92c3b49c4d5eba2c8a14ce34b6b1",
+    "recipeSha256": "e246e4448b9b7c5ba46550c333d062d88f3c08e616e8a57e6cc509a72e367a81",
+    "roles": [
+      "code",
+      "leadership"
+    ],
+    "flags": [
+      "network",
+      "exec",
+      "sends-input"
+    ],
+    "note": "The panel invokes gh GraphQL for requests, reviews and threads and can dispatch a task. Check pagination and stale head SHAs before treating an inbox as complete.",
+    "source": "pr-inbox/mods/pr-inbox/main.js",
+    "sourceSha256": "c66224461be66bbf98839895db2c922cc89fc496acf8207b67fc609a42b277fa"
+  },
+  "mod:Umupa/herdr-tailscale-machines:": {
+    "headCommit": "c939b982c5fbc78286e8c5f8896beaf33794c90a",
+    "recipeSha256": "779b3d68d2a777abb377c3a1a014c8fb6b2ace9bb649926cec6e57f755be8d9e",
+    "roles": [
+      "platform",
+      "security"
+    ],
+    "flags": [
+      "exec",
+      "network",
+      "session-data"
+    ],
+    "note": "Discovery joins Tailscale, mDNS and SSH config and can add a machine. Display only pre-enrolled nodes. Visibility on a tailnet is insufficient authorization.",
+    "source": "mods/tailscale-machines/main.js",
+    "sourceSha256": "66567cac592c2b7a639caec0f9231247a04f52750c3473f8d4fa1b37d2d7f714"
+  },
+  "layout:quaresc/cockpit:app": {
+    "headCommit": "cd37b48b16482b5ddd28d35716d98f8b5d6a5086",
+    "recipeSha256": "a76c2256f19ec5ead98d845970bc945ae07957151f505d50cab77d592350accb",
+    "roles": [
+      "dev",
+      "code",
+      "leadership"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "The layout joins sidebar, queue and work area with cockpit-specific modules. Verify the companion hub separately. Test switching agent without carrying over another ticket or browser state.",
+    "source": "app/layouts/cockpit.json",
+    "sourceSha256": "a65332e9aa3151ebb4edf47f424aef1871a45de1797cc85c202f8dcdbfb594f5"
+  },
+  "layout:herdrdev/herdr-layout-examples:board": {
+    "headCommit": "0ec967640bf854ffb839e9af06c1e0c328bc9815",
+    "recipeSha256": "41ba3202aa5410aba10de0905aea8554b19e65ce89e4d99fa541ab5dcddfbe61",
+    "roles": [
+      "kanban",
+      "dev"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The layout places board cards above active-tab terminals. Its four columns describe agent attention. Keep the authoritative Jira lifecycle independent.",
+    "source": "board/layouts/board.json",
+    "sourceSha256": "f45764b0cd505c4156218053e24594ef1bdd3a47b31cf81ce8d26620f2759cb3"
+  },
+  "layout:herdrdev/herdr-layout-examples:call": {
+    "headCommit": "0ec967640bf854ffb839e9af06c1e0c328bc9815",
+    "recipeSha256": "4a30a4c437d536050ffae8eb5e09156252d4d0f28832e32c98e9dda80496e4d9",
+    "roles": [
+      "visual",
+      "leadership"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The layout embeds the active tab in a simulated call gallery. It supplies a presentation pattern only. Real meeting identity, consent, audio and video require a separate integration.",
+    "source": "call/layouts/call.json",
+    "sourceSha256": "f3efc48b950ee68dce966ef61e816cb594544f9cb1e09f8c9a8b6a369b4e71db"
+  },
+  "layout:herdrdev/herdr-layout-examples:code": {
+    "headCommit": "0ec967640bf854ffb839e9af06c1e0c328bc9815",
+    "recipeSha256": "6678fb1d6d98e7c336ea4cdec4932b7781aab1fa126c09c297635930b107a1aa",
+    "roles": [
+      "code",
+      "dev"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The recipe explicitly shows a fixed read-only CSS slice beside live terminals. Use for visual comparison only and source actual diffs from the pinned worktree.",
+    "source": "code/layouts/code.json",
+    "sourceSha256": "edc5b32cb244d7cf7600bda7c3dca5cd95967f046a2bf302d5fdbba8840957fc"
+  },
+  "layout:herdrdev/herdr-layout-examples:mission": {
+    "headCommit": "0ec967640bf854ffb839e9af06c1e0c328bc9815",
+    "recipeSha256": "ea193da3f5681e1b3db6a51b2e22b3dd0a91fa08283b4f33de3a4617e2e23374",
+    "roles": [
+      "leadership",
+      "visual"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The layout combines a feed with an agent array. The bars encode status. Use an explicit unknown state and avoid inferring completion percentages.",
+    "source": "mission/layouts/mission.json",
+    "sourceSha256": "824f21b87da35aa90173d1ad08886287457efec43e971f02de438bdee17d305a"
+  },
+  "layout:kccarlos/herdr-sheepdog:sheepdog-layout": {
+    "headCommit": "75d6bc050f320a389906c5dd64a235a236614f2d",
+    "recipeSha256": "c190c40d7dd03433ed40a5fc116d555942eed434b45ea9f22e91b26703ff6d53",
+    "roles": [
+      "leadership",
+      "handoff",
+      "dev"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "The layout adds Sheepdog to spaces, agents, tabs, changes and the active terminal. Voice requires a paired daemon. Verify reconnect and transcript retention separately.",
+    "source": "sheepdog-layout/layouts/sheepdog.json",
+    "sourceSha256": "5d588fe4067e00317515420e550eab64d1a3bdabc12dd89d3e73b0d85ce97449"
+  },
+  "layout:solveitag/herdr-ops-desktop:engineering-ops": {
+    "headCommit": "c3b908e88ccade1e9b86ccfee5cb5401b9519fde",
+    "recipeSha256": "5035f8024b66c421b3329d60745882f67219fba1eef5714eb8fdf398dc67e941",
+    "roles": [
+      "kanban",
+      "code",
+      "leadership",
+      "dev"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "The layout separates engineering-ops, agents and active terminal. Its recipe separates Linear, GitHub checks and status. Verify data scopes and map Jira explicitly. Android is a separate companion.",
+    "source": "engineering-ops/layouts/engineering-ops.json",
+    "sourceSha256": "3198472419712bf2078acccedc958984239db4301c3518a942f51fe18a5a2712"
+  },
+  "layout:isaacin42/herdr-layouts:darkroom": {
+    "headCommit": "73bf616382d6b5c0ae5f73edf3cd122c4f51cda9",
+    "recipeSha256": "295a892f6ac3307dee02b2ece10dce44d1903b02313536bebaea4481f52cfbfa",
+    "roles": [
+      "visual"
+    ],
+    "flags": [
+      "sends-input"
+    ],
+    "note": "The darkroom metaphor includes a PULL action that presses Enter. Keep the visual status only and remove any shortcut that could consent to a pending operation.",
+    "source": "darkroom/layouts/darkroom.json",
+    "sourceSha256": "f9bc83e23dceb00ecbdd7ae2f76cd50c955400eb30592af3e9e6b140e8167ae2"
+  },
+  "layout:Skaanning/officetime:": {
+    "headCommit": "24b4bc2bd27ea7763c6696c7e6d1a49277e5150a",
+    "recipeSha256": "7c5e91af8ce852f074634a6656450108246fbd1e44b1f183804d69e0020bef3a",
+    "roles": [
+      "visual",
+      "leadership"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The office groups local desks by space and places remote workers in a meeting room. Idle animations are decorative. Always show text status and avoid productivity inference.",
+    "source": "mods/office-top/main.js",
+    "sourceSha256": "c5bcc816a1398ce8205846b25360274c15f504a3eaebd4eb3b6ec6054f9060f5"
+  },
+  "layout:isaacin42/herdr-layouts:orrery": {
+    "headCommit": "73bf616382d6b5c0ae5f73edf3cd122c4f51cda9",
+    "recipeSha256": "fe9340223acdeec79f1605b064b86466b148c1e9cdc68ec14d85c866d90dd115",
+    "roles": [
+      "visual",
+      "leadership"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The orbit table puts blocked agents closest and gives unknown and idle the same radius. Pair it with accessible text and distinguish disconnected sessions.",
+    "source": "orrery/mods/orrery/main.js",
+    "sourceSha256": "e10910466346ccc298ce327758fc98251c431775f7868dce5a117b609bd6a1f2"
+  },
+  "layout:assadf/herdr:packages/agent-crew-board": {
+    "headCommit": "d74a600e413a54ba6a4321cd6f7c32752a061e62",
+    "recipeSha256": "886e60b1828994a4b57b985423e952ba6eb8efdaa0d52a5246518b406a9171b6",
+    "roles": [
+      "kanban",
+      "handoff",
+      "leadership",
+      "dev"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The board reads crew.roster and role labels. It can count exited agents as Done and omit unlisted roles. Reconcile against ticket receipts and surface orphan sessions before sign-off.",
+    "source": "packages/agent-crew-board/mods/crew-board/main.js",
+    "sourceSha256": "d726d39299ca8517692442b805ff3b10c1552e28692f3111fc0081ed392781eb"
+  },
+  "mod:jotafurtado/herdr-huddle:": {
+    "headCommit": "2afde5d57bb0f669ef1a1d48844f7812459ea1c9",
+    "recipeSha256": "7c8b2d9c5d7deddddbcf0c58d6cd769c757be740339dfff6e7b79a9f685c2004",
+    "roles": [
+      "generated-ui",
+      "handoff",
+      "security"
+    ],
+    "flags": [
+      "sends-input",
+      "session-data",
+      "write"
+    ],
+    "note": "Huddle uses A2UI v1.0 surfaces, per-terminal inboxes and durable replies. Claude hooks can handle permissions. Start with non-sensitive questions and reject duplicate or late replies.",
+    "source": "mods/huddle/main.js",
+    "sourceSha256": "cfb8a5b68f548cae23dfbd09c79461af544f8ee759cec522a018ae3d0a753500"
+  },
+  "mod:greenflagged/herdr-greenflagged:": {
+    "headCommit": "92cb62b5ed26412a7a5ec080dc8c550e294cac77",
+    "recipeSha256": "c0e325a64f389fcf42a3fa91558b8c97182061084b35fc506ff9c0482f77cb1f",
+    "roles": [
+      "security",
+      "code"
+    ],
+    "flags": [
+      "network"
+    ],
+    "note": "Greenflagged reads dependency trees and offers opt-in npm checks with a token. Stay in the local untokened view and show coverage limits. A partial tree cannot establish compliance.",
+    "source": "mods/greenflagged/main.js",
+    "sourceSha256": "047067948d6e750d37b97ac2c37223c3b1de61c4b4c5d74244940df3618edcac"
+  },
+  "mod:CiprianSpiridon/herdr-mission-control:mission-control-jira": {
+    "headCommit": "594284673251bf085d2395b301868147de6e7ca3",
+    "recipeSha256": "7befcac5969cdcb530b877a38f379869f9bba3bde0c4d7a261b1b57dcce417df",
+    "roles": [
+      "kanban",
+      "dev"
+    ],
+    "flags": [
+      "network",
+      "exec",
+      "write"
+    ],
+    "note": "The Jira board separates current and all spaces. The recipe binds a launch to machine, checkout and account. Test identical ticket keys on two sites and change focus mid-launch.",
+    "source": "mission-control-jira/mods/mission-control-jira/main.js",
+    "sourceSha256": "da813dc25e70fdba2986d22808f097ca93ddb32a5a960b04540b366dd7c50f2b"
+  },
+  "mod:enchang1017/herdr-mod:team": {
+    "headCommit": "24567810970387ef9161ae5c17062e28229ae0b5",
+    "recipeSha256": "259b6931a4266012b6cfa54d39f1f0fecce65ffa54dd4a3209b50f009f87e097",
+    "roles": [
+      "dev",
+      "handoff"
+    ],
+    "flags": [
+      "exec",
+      "write"
+    ],
+    "note": "The launcher offers tab and worktree paths for templates, a Jira-driven Claude flow and GitLab review. Require approved templates and verify the target branch before starting.",
+    "source": "team/mods/team/main.js",
+    "sourceSha256": "1908c8f3ad1034966ddd549b516a0ff775fe01530756fcb870bb37a7f23f02c0"
+  },
+  "mod:jslowack/herdr-ranch:herdr-ranch-issues": {
+    "headCommit": "999eb3e81c239a0db57729ade3c9c558a90b0798",
+    "recipeSha256": "92c6209ead018be3ca495a40493126d4b077567a1224d60638ef1f7be9cb3bd6",
+    "roles": [
+      "kanban",
+      "domain"
+    ],
+    "flags": [
+      "network",
+      "exec"
+    ],
+    "note": "The Issues panel states Jira and GitHub reads are read-only. The recipe allows guessed bindings. For an enterprise deployment require explicit tenant, repository and project.",
+    "source": "herdr-ranch-issues/mods/herdr-ranch-issues/main.js",
+    "sourceSha256": "0b0616990e8734a7c03ffc159a670e87dbd1c58c7727edf56c569b718f83ee28"
+  },
+  "mod:jchen0824/herdr-mods:artifacts": {
+    "headCommit": "232363b54d953c2fcab684d8530bdb369c30f3bd",
+    "recipeSha256": "9780fbef67fc75a86bed870d562c9ba6e10a1cdf9e3de443c70aa9f5d703b9c3",
+    "roles": [
+      "generated-ui",
+      "handoff",
+      "visual"
+    ],
+    "flags": [
+      "network",
+      "session-data",
+      "sends-input"
+    ],
+    "note": "The artifact inbox tracks versions and comments. Rendering occurs on a separate browser page. Bind feedback to publisher and digest and sandbox that page.",
+    "source": "artifacts/mods/artifacts/main.js",
+    "sourceSha256": "dee3a0fa718888a10082311415ff03a011bdc0124fe771f52e7949059895f129"
+  },
+  "mod:yycholla/herdr-easel-mod:": {
+    "headCommit": "c438d546bbc2703b2008b2705980e832d30679f9",
+    "recipeSha256": "26d1c2a88f711e4812fb1b6ed4ad62f500b609e3ee50053ce095c0fb37b2951d",
+    "roles": [
+      "generated-ui",
+      "visual",
+      "handoff"
+    ],
+    "flags": [
+      "exec",
+      "sends-input"
+    ],
+    "note": "Easel delegates preview and feedback calls to a GPUI helper and associates annotations with versions. Isolate helper execution and allow only validated preview data.",
+    "source": "mods/easel/main.js",
+    "sourceSha256": "e1ed66a623740f982a6a54792e5a29baa2b4ef83dd94e8dcc1b13755de8d8729"
+  },
+  "mod:nozikov/herdr-issues:": {
+    "headCommit": "9883b440499c8a2b04c954d846d455a97a60a38e",
+    "recipeSha256": "915f142ccc5ead3e6b7782c110705abbf35b86460885b528aa810edcbd2b68d4",
+    "roles": [
+      "kanban",
+      "dev",
+      "code"
+    ],
+    "flags": [
+      "network",
+      "write",
+      "exec"
+    ],
+    "note": "The issue panel starts a ticket in a dedicated worktree and describes a read-only tracker connection. Treat issue text as untrusted data and retain local launch confirmation.",
+    "source": "mods/issues/main.js",
+    "sourceSha256": "66f34eebf3faf72eeb53e9d2f686973a0bfc943c8696a5623781c683bf738570"
+  },
+  "mod:gbrinan/herdr-team-pane:checks": {
+    "headCommit": "4a4722849cc3013e1a5bab3f24ad1f65f79423dc",
+    "recipeSha256": "da584e5c3cee6ff4f74e1544d992b7cc199fb869b4bae497933c78861f46e31d",
+    "roles": [
+      "security",
+      "code",
+      "handoff"
+    ],
+    "flags": [
+      "exec",
+      "sends-input"
+    ],
+    "note": "Checks runs repository-defined commands and can send evidence to a pane labelled reviewer. An agent may edit the command list. Require trusted checks and independently verified results.",
+    "source": "checks/mods/checks/main.js",
+    "sourceSha256": "789f5af38d174d84e99b45e35e2306573e118efe73d188a601cb7d45f8227868"
+  },
+  "mod:AnnasCookies/herdr-mods:artifact-preview": {
+    "headCommit": "128757a804d27b65441773017fbf4bcd6f1e71fc",
+    "recipeSha256": "a3318d7bc508c04dd852a0591ef0ffbbb6614d692fe4f7b348236bf5c45fae75",
+    "roles": [
+      "visual",
+      "handoff"
+    ],
+    "flags": [
+      "session-data",
+      "sends-input",
+      "write"
+    ],
+    "note": "The panel links annotations to files across machines. Use fixture screenshots, restrict file roots and do not carry comments across file revisions without a review.",
+    "source": "artifact-preview/mods/artifact-preview/main.js",
+    "sourceSha256": "edd764e419e906e214c3be3f77fa649c18f01ae2d42a85f280b99402ae358b72"
+  },
+  "mod:grantstephens/herdr-recipes:meetings": {
+    "headCommit": "cff653e88f91b749cd694f5526a0140230363833",
+    "recipeSha256": "e5f6026e8e9ae575495e7540db35565f8513a6db950542e0b1d953b9e03a0b0a",
+    "roles": [
+      "domain",
+      "leadership"
+    ],
+    "flags": [
+      "session-data",
+      "exec",
+      "write"
+    ],
+    "note": "The panel starts a meeting helper that records microphone and speaker audio and writes notes. Consent, deletion and calendar identity are separate. No Tavus attendee is demonstrated.",
+    "source": "meetings/mods/meetings/main.js",
+    "sourceSha256": "b5a160a9fcafc8c0dfa9f04eb48780d16762d028c887e57049b1a87d8e48ccbd"
+  },
+  "mod:beningkumalahaqi/herdr-haqi:herdr-skill-library": {
+    "headCommit": "40312e873a4a72c05c7674568978031335e2199e",
+    "recipeSha256": "f1885ae5177a4815889a6769b399eebc560ba667b99a5076eb714b3a410b85a9",
+    "roles": [
+      "security",
+      "dev"
+    ],
+    "flags": [
+      "supply-chain",
+      "write",
+      "network"
+    ],
+    "note": "The library records source SHAs and applied hashes to flag drift. Keep a separately approved baseline. A locally writable stamp cannot authenticate a publisher.",
+    "source": "herdr-skill-library/mods/skill-library/main.js",
+    "sourceSha256": "f25f4f83f02455b67bd2f270d05b103a8bcabbd747f086e42f3a88ab3c6a8ebd"
+  },
+  "layout:CiprianSpiridon/herdr-mission-control:mission-control": {
+    "headCommit": "594284673251bf085d2395b301868147de6e7ca3",
+    "recipeSha256": "489d741eb6bc6e8347f4247ce4ef0cb6f6d74f3d5f249c1bd11e3dc93d5b34ab",
+    "roles": [
+      "leadership",
+      "kanban",
+      "code",
+      "dev"
+    ],
+    "flags": [
+      "network",
+      "session-data"
+    ],
+    "note": "The classic layout places Jira and GitHub sources beside native spaces, agents and terminals. Start with a single crew and verify account isolation before allowing an all-spaces view.",
+    "source": "mission-control/layouts/mission-control-classic.json",
+    "sourceSha256": "e1afdd2cc3eba3a1f767bb9839daa0d958e4fe9d6578249f4ff1f100566a1eac"
+  },
+  "layout:martinkozle/herdr-corral:": {
+    "headCommit": "3edab31a16cfe117a44ae50b908b3c3966b16d97",
+    "recipeSha256": "05d8f5d7883d20ad0ed5b35de338704b85ceeeef2c8533c369e1b2d5e506cbf1",
+    "roles": [
+      "kanban",
+      "dev",
+      "code"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The layout mounts corral-board beside sheet panes, files and changes. The recipe groups Claude and Codex under tasks. Explicitly bind PRs to revisions before trusting printed links.",
+    "source": "layouts/corral.json",
+    "sourceSha256": "6e665bbc88cb1165fb39bc8819ea2d6f4940bafa6f1ab89137ce3266586fe304"
+  },
+  "layout:byte-rose/herdr-kifaru-security:": {
+    "headCommit": "fdad87a19e6ccbb67924e1ee33222c9b7065a3d2",
+    "recipeSha256": "cd16fd39fb5896f20eed4506b6c46ae5d05a2245b560c15d68f4a19b7418c508",
+    "roles": [
+      "security",
+      "leadership"
+    ],
+    "flags": [
+      "session-data"
+    ],
+    "note": "The layout puts an agent queue and a five-step review panel around live terminals. Treat it as a checklist. Require separately produced evidence for each security decision.",
+    "source": "layouts/kifaru-security.json",
+    "sourceSha256": "eddb767728b2c342239470b74fb137c62f2b23f6a606768f8c86a456f33bc36e"
+  },
+  "layout:Bigous/smartmate:": {
+    "headCommit": "f659a282ece7af39574609b72ce4fed1db1027a6",
+    "recipeSha256": "b6b32269f49d2ed4fd8f370c41a40df3cbc40228d160aeb8578609b03e24d4bb",
+    "roles": [
+      "dev",
+      "platform",
+      "leadership"
+    ],
+    "flags": [
+      "session-data",
+      "exec",
+      "write"
+    ],
+    "note": "SmartMate groups remote machines and separates tasks, artifacts and local review notes. Its DBX receipts are records. Verify origin separately. The recipe opens the system browser.",
+    "source": "layouts/smart-mate.json",
+    "sourceSha256": "4939ad496d4250e1893033dedc7b1ef205dc5364eb0737f4ede1125944847804"
+  }
+}

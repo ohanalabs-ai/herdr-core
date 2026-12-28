@@ -1,0 +1,14 @@
+data: {"type":"RUN_STARTED","threadId":"vote","runId":"demo-read"}
+
+data: {"type":"STATE_SNAPSHOT","snapshot":{"kind":"engineering","mode":"enterprise","groups":["Delivery","Assurance"],"places":["Interview","Architecture","Implementation","Verification","Release"],"prompt":"Software security and release evidence","id":"vote","title":"Planeo · Vote","station":0,"site":0,"grant":false,"sample":null,"subject":"","status":"intake","requirement":null,"design":null,"approved":false,"report":null,"corrected":false,"activities":[],"tasks":[],"history":[],"discussion":[],"selected":"","roles":[{"id":"a30632281351","name":"Distinguished Engineer","mission":"Summarize risks and request a human decision","group":"Delivery","tools":[]},{"id":"4e7f024a338f","name":"Principal Engineer","mission":"Break requirements into work and collect evidence","group":"Delivery","tools":[]},{"id":"a676bd4d3c20","name":"Kubernetes","mission":"Compare runtime identity with the candidate","group":"Delivery","tools":[]},{"id":"a4c46ec9ff0b","name":"Docker","mission":"Check the SBOM and remediation evidence","group":"Assurance","tools":[]},{"id":"d3a7065c63fd","name":"GitHub","mission":"Match source, tests and review to the build","group":"Assurance","tools":[]}],"ledger":[],"rev":0,"profiles":[{"id":"vote","title":"Planeo · Vote","kind":"engineering"},{"id":"farm","title":"FarmFlows · Santa Luz","kind":"farm"},{"id":"studio","title":"Rizko · Atelier","kind":"art"}],"connector":{"tenant":"engineering","role":"principal","subject":"service-01","tool":"engineering_read","columns":["service","release","status"]},"verified":false,"brief":"I need the customer’s problem and a testable acceptance condition before I staff this work."}}
+
+data: {"type":"ACTIVITY_SNAPSHOT","messageId":"view-vote","activityType":"planeo.view","content":{"layout":"engineering","stations":["Interview","Architecture","Implementation","Verification","Release"],"groups":["Delivery","Assurance"],"roles":["a30632281351","4e7f024a338f","a676bd4d3c20","a4c46ec9ff0b","d3a7065c63fd"],"status":"intake","mode":"enterprise"}}
+
+data: {"type":"TEXT_MESSAGE_START","messageId":"1a7e7026b83b4cd2a7b2b4fb4f487dab","role":"assistant"}
+
+data: {"type":"TEXT_MESSAGE_CONTENT","messageId":"1a7e7026b83b4cd2a7b2b4fb4f487dab","delta":"I need the customer’s problem and a testable acceptance condition before I staff this work."}
+
+data: {"type":"TEXT_MESSAGE_END","messageId":"1a7e7026b83b4cd2a7b2b4fb4f487dab"}
+
+data: {"type":"RUN_FINISHED","threadId":"vote","runId":"demo-read"}
+

@@ -1,0 +1,218 @@
+{
+  "ticket": "VOTE-18",
+  "requirement": "Show which Vote build is running and which release checks still need evidence before human review.",
+  "crew": "demo-website",
+  "repository": "planeodev/docker-voting-app-example",
+  "manifest": {
+    "workload": {
+      "ready": true
+    },
+    "remediation": {
+      "advisory": "CVE-DEMO-001",
+      "status": "open"
+    }
+  },
+  "checks": [
+    {
+      "id": "readiness",
+      "role": "k8s",
+      "title": "Workload readiness",
+      "status": "pass",
+      "evidence": "Vote reports ready.",
+      "action": ""
+    },
+    {
+      "id": "image",
+      "role": "k8s",
+      "title": "Image identity",
+      "status": "missing",
+      "evidence": "We need both image digests to identify the running build.",
+      "action": "Match the reported workload digest to the release candidate."
+    },
+    {
+      "id": "sbom",
+      "role": "docker",
+      "title": "Software bill of materials",
+      "status": "missing",
+      "evidence": "No evidence supplied for software bill of materials.",
+      "action": "Attach an SPDX 2.3 inventory reference for this image."
+    },
+    {
+      "id": "provenance",
+      "role": "docker",
+      "title": "Build provenance",
+      "status": "missing",
+      "evidence": "No evidence supplied for build provenance.",
+      "action": "Supply a build reference linking the image digest to its source revision."
+    },
+    {
+      "id": "remediation",
+      "role": "docker",
+      "title": "CVE-DEMO-001 remediation",
+      "status": "mismatch",
+      "evidence": "The supplied record lists CVE-DEMO-001 as open.",
+      "action": "Ask the owner for a fixed-status record for CVE-DEMO-001 on this image."
+    },
+    {
+      "id": "tests",
+      "role": "github",
+      "title": "Release tests",
+      "status": "missing",
+      "evidence": "No evidence supplied for release tests.",
+      "action": "Supply passing test evidence for this revision and image."
+    },
+    {
+      "id": "approval",
+      "role": "github",
+      "title": "Pull request review",
+      "status": "missing",
+      "evidence": "No evidence supplied for pull request review.",
+      "action": "Obtain a named reviewer's PR approval for this exact revision and image."
+    }
+  ],
+  "gaps": [
+    "Match the reported workload digest to the release candidate.",
+    "Attach an SPDX 2.3 inventory reference for this image.",
+    "Supply a build reference linking the image digest to its source revision.",
+    "Ask the owner for a fixed-status record for CVE-DEMO-001 on this image.",
+    "Supply passing test evidence for this revision and image.",
+    "Obtain a named reviewer's PR approval for this exact revision and image."
+  ],
+  "summary": "6 of 7 evidence checks need follow-up. Hold for a human.",
+  "status": "blocked",
+  "human_hold": true,
+  "deployed": false,
+  "handoffs": [
+    {
+      "step": 1,
+      "role": "principal",
+      "to": "k8s",
+      "depends_on": [],
+      "check_ids": [],
+      "summary": "VOTE-18 \u00b7 Compare Vote readiness and workload identity with the candidate."
+    },
+    {
+      "step": 2,
+      "role": "principal",
+      "to": "docker",
+      "depends_on": [],
+      "check_ids": [],
+      "summary": "VOTE-18 \u00b7 Review the inventory, build and declared remediation."
+    },
+    {
+      "step": 3,
+      "role": "k8s",
+      "to": "github",
+      "depends_on": [
+        1
+      ],
+      "check_ids": [
+        "readiness",
+        "image"
+      ],
+      "summary": "Vote reports ready. We need both image digests to identify the running build."
+    },
+    {
+      "step": 4,
+      "role": "docker",
+      "to": "github",
+      "depends_on": [
+        2
+      ],
+      "check_ids": [
+        "sbom",
+        "provenance",
+        "remediation"
+      ],
+      "summary": "No evidence supplied for software bill of materials. No evidence supplied for build provenance. The supplied record lists CVE-DEMO-001 as open."
+    },
+    {
+      "step": 5,
+      "role": "github",
+      "to": "principal",
+      "depends_on": [
+        3,
+        4
+      ],
+      "check_ids": [
+        "tests",
+        "approval"
+      ],
+      "summary": "No evidence supplied for release tests. No evidence supplied for pull request review."
+    },
+    {
+      "step": 6,
+      "role": "principal",
+      "to": "de",
+      "depends_on": [
+        5
+      ],
+      "check_ids": [],
+      "summary": "6 of 7 evidence checks need follow-up. Hold for a human."
+    },
+    {
+      "step": 7,
+      "role": "de",
+      "to": "human",
+      "depends_on": [
+        6
+      ],
+      "check_ids": [],
+      "summary": "Start with the first gap. Match the reported workload digest to the release candidate."
+    }
+  ],
+  "profile": "planeo.vote.review.v1",
+  "run_id": "cab0aec9-3078-41ce-a8b4-e7a113c0b0b9",
+  "public_key": "WYXXOTlvk06P1AM9iUvCFsdVvN1gC/LRW7aHHuRBGAs=",
+  "receipts": [
+    {
+      "step": 1,
+      "role": "principal",
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "digest": "19e0059006d342486c48fcb2019a3b3e8ac2e41ad2f8aeec93dd11e46019aa79",
+      "signature": "84sZ4zNv/AJOBdYmZPX5z89tzYaWCuZmJHEvRg5UmeVZghpv8PMvdLZShEiY1vnKnik+3ikGwJnVlthfBEKTBA=="
+    },
+    {
+      "step": 2,
+      "role": "principal",
+      "previous": "19e0059006d342486c48fcb2019a3b3e8ac2e41ad2f8aeec93dd11e46019aa79",
+      "digest": "6f6052c750d9c1225c1658fec527dbd46211b37c1d88a837d12e7f496fc37e5b",
+      "signature": "mgpP17CpqPK0n+6PdwJA9Pw9PeAfO5muSurDINXVNyFvI88hxbzG6sjODLWAJj0q8gJc4AJthxajODNo7M/wCA=="
+    },
+    {
+      "step": 3,
+      "role": "k8s",
+      "previous": "6f6052c750d9c1225c1658fec527dbd46211b37c1d88a837d12e7f496fc37e5b",
+      "digest": "0028d8e258d81e771a9da9b095f1214f97b09e16c5c3dbb74aed6863d033535d",
+      "signature": "id6hdwDYrFTg0yEnIe2ajG5ve1gR97jCH9kKR8js0o1MWMFZuLa/zT/viNzaA1nNmIT54K+HN1087GVh7NWRCA=="
+    },
+    {
+      "step": 4,
+      "role": "docker",
+      "previous": "0028d8e258d81e771a9da9b095f1214f97b09e16c5c3dbb74aed6863d033535d",
+      "digest": "def91f2d43d0a6ba7fdad650a98d06eeceb593e534695c34a3f48c20c25cf9f7",
+      "signature": "9SmcE2fhJvlAcw0tys3Kg/Xz9MeonKMeYqULmMPJ7qD7GcCfE9URc9aKaRYN5NBo3h5Ydt7/6e3U6EnQh4fZDQ=="
+    },
+    {
+      "step": 5,
+      "role": "github",
+      "previous": "def91f2d43d0a6ba7fdad650a98d06eeceb593e534695c34a3f48c20c25cf9f7",
+      "digest": "cd3e88e2150f6f4fd262312cf21314fc3dc9ef9b7ba0f1d0ff1305a6a13c5aea",
+      "signature": "EpUNbI/BtLT77jo0rlyU3EK7pesgLbXS54HPa5BBp05UEZEIRoYjNpfjbnZc+319aCjPi12oE7oSJCzGHIvECQ=="
+    },
+    {
+      "step": 6,
+      "role": "principal",
+      "previous": "cd3e88e2150f6f4fd262312cf21314fc3dc9ef9b7ba0f1d0ff1305a6a13c5aea",
+      "digest": "5bb63f3dc73fba50cb4c2a89af84cfbde5681fd821f0037d654113f5ac3a31ce",
+      "signature": "IXnnnIpEBKwccBNgXDYna5ENRZD2wmLwJX/pnDbElWntGPUYCVP6ACiWlJWjjbmKU7Wf2X1PdbnTnUzQNSjODw=="
+    },
+    {
+      "step": 7,
+      "role": "de",
+      "previous": "5bb63f3dc73fba50cb4c2a89af84cfbde5681fd821f0037d654113f5ac3a31ce",
+      "digest": "1ea802445d5f5bfd9e7356754a4b6c0e5c9197eb85d8cc5ea346c0723d023de8",
+      "signature": "H3Aw8efP1OjPn9KHhB6HBMwy3fMfiz0wodnWILe47CCWEtGMqJlzZQsg5yUAEwYk1fMuvTc3Yo/T2550L3riAw=="
+    }
+  ]
+}
