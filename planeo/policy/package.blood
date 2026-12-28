@@ -1,0 +1,5 @@
+Package {
+    name: "scope_lab"
+    version: "0.1.0"
+    entry: "scope_lab.main"
+}
