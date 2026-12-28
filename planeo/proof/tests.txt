@@ -1,0 +1,59 @@
+test_events (test_events.Transport.test_events) ... ok
+test_wrong_workspace (test_events.Transport.test_wrong_workspace) ... ok
+test_art (test_factory.Flow.test_art) ... ok
+test_boundary (test_factory.Flow.test_boundary) ... ok
+test_custom (test_factory.Flow.test_custom) ... ok
+test_design_and_hold (test_factory.Flow.test_design_and_hold) ... ok
+test_empty_restart (test_factory.Flow.test_empty_restart) ... ok
+test_extra_roles (test_factory.Flow.test_extra_roles) ... ok
+test_generation_and_switch (test_factory.Flow.test_generation_and_switch) ... ok
+test_hire_for_gap (test_factory.Flow.test_hire_for_gap) ... ok
+test_integrity (test_factory.Flow.test_integrity) ... ok
+test_ledger (test_factory.Flow.test_ledger) ... ok
+test_no_markup_in_plan (test_factory.Flow.test_no_markup_in_plan) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 4.953s
+
+OK
+test_bundled_rehearsals_replay (planeo.security.test_pipeline.VoteReview.test_bundled_rehearsals_replay) ... ok
+test_cli_replay_duplicate_key_and_tamper (planeo.security.test_pipeline.VoteReview.test_cli_replay_duplicate_key_and_tamper) ... ok
+test_corrected_claims_still_require_a_human (planeo.security.test_pipeline.VoteReview.test_corrected_claims_still_require_a_human) ... ok
+test_no_evidence_and_untrusted_fields (planeo.security.test_pipeline.VoteReview.test_no_evidence_and_untrusted_fields) ... ok
+test_order_and_dependency_edges (planeo.security.test_pipeline.VoteReview.test_order_and_dependency_edges) ... ok
+test_other_release_bad_status_or_false_readiness_blocks_review (planeo.security.test_pipeline.VoteReview.test_other_release_bad_status_or_false_readiness_blocks_review) ... ok
+test_ready_alone_does_not_identify_a_release (planeo.security.test_pipeline.VoteReview.test_ready_alone_does_not_identify_a_release) ... ok
+test_tamper_detection_and_independent_trust (planeo.security.test_pipeline.VoteReview.test_tamper_detection_and_independent_trust) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.408s
+
+OK
+test_template (test_actor.Actor.test_template) ... ok
+test_deployment_contract (test_gateway.Cluster.test_deployment_contract) ... ok
+test_fixture_model (test_gateway.Cluster.test_fixture_model) ... ok
+test_stateless_fixture (test_gateway.Cluster.test_stateless_fixture) ... ok
+test_streamed_model (test_gateway.Cluster.test_streamed_model) ... ok
+test_bounded_policy (test_legacy.Tools.test_bounded_policy) ... ok
+test_external_schema_pin (test_legacy.Tools.test_external_schema_pin) ... ok
+test_generated_server_and_preinitialize (test_legacy.Tools.test_generated_server_and_preinitialize) ... ok
+test_live_stdio (test_legacy.Tools.test_live_stdio) ... ok
+test_no_foreign_or_duplicate_row (test_legacy.Tools.test_no_foreign_or_duplicate_row) ... ok
+test_operator_allowlist (test_legacy.Tools.test_operator_allowlist) ... ok
+test_subject_is_sealed (test_legacy.Tools.test_subject_is_sealed) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.622s
+
+OK
+test_combined_search_and_protocol (test_inventory.Inventory.test_combined_search_and_protocol) ... ok
+test_frozen_exports (test_inventory.Inventory.test_frozen_exports) ... ok
+test_invalid_references (test_inventory.Inventory.test_invalid_references) ... ok
+test_reproducibility (test_inventory.Inventory.test_reproducibility) ... ok
+test_scoring (test_inventory.Inventory.test_scoring) ... ok
+test_trust_boundaries (test_inventory.Inventory.test_trust_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.336s
+
+OK

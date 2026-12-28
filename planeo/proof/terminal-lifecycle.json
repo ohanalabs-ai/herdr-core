@@ -1,0 +1,618 @@
+{
+  "session-before": [
+    {
+      "address": "t1",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Human review",
+      "folder": "planeo-vote/project"
+    },
+    {
+      "address": "t2",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-vote / Distinguished Engineer",
+      "folder": "planeo-vote/1f5a5d1b6b4b"
+    },
+    {
+      "address": "t3",
+      "agent": "planeo-fixture",
+      "status": "done",
+      "state": "live",
+      "where": "planeo-vote / Principal Engineer",
+      "folder": "planeo-vote/41e6b74ad7bd"
+    },
+    {
+      "address": "t4",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    },
+    {
+      "address": "t5",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Docker",
+      "folder": "planeo-vote/aa09091d4f29"
+    },
+    {
+      "address": "t6",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / GitHub",
+      "folder": "planeo-vote/e0f7eb89034c"
+    },
+    {
+      "address": "t7",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-farm / Human review",
+      "folder": "planeo-farm/project"
+    },
+    {
+      "address": "t8",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Farm manager",
+      "folder": "planeo-farm/1e4fad55a10b"
+    },
+    {
+      "address": "t9",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Herd records",
+      "folder": "planeo-farm/cc70f26953dd"
+    },
+    {
+      "address": "t10",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Weigh station",
+      "folder": "planeo-farm/9d519286f84d"
+    },
+    {
+      "address": "t11",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Movement lead",
+      "folder": "planeo-farm/2130ee9550c0"
+    },
+    {
+      "address": "t12",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Sales & accounts",
+      "folder": "planeo-farm/a9bae81aabef"
+    },
+    {
+      "address": "t13",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-studio / Human review",
+      "folder": "planeo-studio/project"
+    },
+    {
+      "address": "t14",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Studio lead",
+      "folder": "planeo-studio/89a7e4335efe"
+    },
+    {
+      "address": "t15",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Sketch artist",
+      "folder": "planeo-studio/10690ad7d842"
+    },
+    {
+      "address": "t16",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Porcelain artist",
+      "folder": "planeo-studio/d27f1bf97176"
+    },
+    {
+      "address": "t17",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Kiln lead",
+      "folder": "planeo-studio/83d2449d8aac"
+    },
+    {
+      "address": "t18",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Gallery curator",
+      "folder": "planeo-studio/cb3b79bf94f4"
+    },
+    {
+      "address": "t19",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    }
+  ],
+  "session-after": [
+    {
+      "address": "t1",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Human review",
+      "folder": "planeo-vote/project"
+    },
+    {
+      "address": "t2",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-vote / Distinguished Engineer",
+      "folder": "planeo-vote/1f5a5d1b6b4b"
+    },
+    {
+      "address": "t3",
+      "agent": "planeo-fixture",
+      "status": "done",
+      "state": "live",
+      "where": "planeo-vote / Principal Engineer",
+      "folder": "planeo-vote/41e6b74ad7bd"
+    },
+    {
+      "address": "t4",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    },
+    {
+      "address": "t5",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Docker",
+      "folder": "planeo-vote/aa09091d4f29"
+    },
+    {
+      "address": "t6",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / GitHub",
+      "folder": "planeo-vote/e0f7eb89034c"
+    },
+    {
+      "address": "t7",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-farm / Human review",
+      "folder": "planeo-farm/project"
+    },
+    {
+      "address": "t8",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Farm manager",
+      "folder": "planeo-farm/1e4fad55a10b"
+    },
+    {
+      "address": "t9",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Herd records",
+      "folder": "planeo-farm/cc70f26953dd"
+    },
+    {
+      "address": "t10",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Weigh station",
+      "folder": "planeo-farm/9d519286f84d"
+    },
+    {
+      "address": "t11",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Movement lead",
+      "folder": "planeo-farm/2130ee9550c0"
+    },
+    {
+      "address": "t12",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Sales & accounts",
+      "folder": "planeo-farm/a9bae81aabef"
+    },
+    {
+      "address": "t13",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-studio / Human review",
+      "folder": "planeo-studio/project"
+    },
+    {
+      "address": "t14",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Studio lead",
+      "folder": "planeo-studio/89a7e4335efe"
+    },
+    {
+      "address": "t15",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Sketch artist",
+      "folder": "planeo-studio/10690ad7d842"
+    },
+    {
+      "address": "t16",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Porcelain artist",
+      "folder": "planeo-studio/d27f1bf97176"
+    },
+    {
+      "address": "t17",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Kiln lead",
+      "folder": "planeo-studio/83d2449d8aac"
+    },
+    {
+      "address": "t18",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Gallery curator",
+      "folder": "planeo-studio/cb3b79bf94f4"
+    },
+    {
+      "address": "t19",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    }
+  ],
+  "session-returned": [
+    {
+      "address": "t1",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Human review",
+      "folder": "planeo-vote/project"
+    },
+    {
+      "address": "t2",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-vote / Distinguished Engineer",
+      "folder": "planeo-vote/1f5a5d1b6b4b"
+    },
+    {
+      "address": "t3",
+      "agent": "planeo-fixture",
+      "status": "done",
+      "state": "live",
+      "where": "planeo-vote / Principal Engineer",
+      "folder": "planeo-vote/41e6b74ad7bd"
+    },
+    {
+      "address": "t4",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    },
+    {
+      "address": "t5",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Docker",
+      "folder": "planeo-vote/aa09091d4f29"
+    },
+    {
+      "address": "t6",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / GitHub",
+      "folder": "planeo-vote/e0f7eb89034c"
+    },
+    {
+      "address": "t7",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-farm / Human review",
+      "folder": "planeo-farm/project"
+    },
+    {
+      "address": "t8",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Farm manager",
+      "folder": "planeo-farm/1e4fad55a10b"
+    },
+    {
+      "address": "t9",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Herd records",
+      "folder": "planeo-farm/cc70f26953dd"
+    },
+    {
+      "address": "t10",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Weigh station",
+      "folder": "planeo-farm/9d519286f84d"
+    },
+    {
+      "address": "t11",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Movement lead",
+      "folder": "planeo-farm/2130ee9550c0"
+    },
+    {
+      "address": "t12",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Sales & accounts",
+      "folder": "planeo-farm/a9bae81aabef"
+    },
+    {
+      "address": "t13",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-studio / Human review",
+      "folder": "planeo-studio/project"
+    },
+    {
+      "address": "t14",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Studio lead",
+      "folder": "planeo-studio/89a7e4335efe"
+    },
+    {
+      "address": "t15",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Sketch artist",
+      "folder": "planeo-studio/10690ad7d842"
+    },
+    {
+      "address": "t16",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Porcelain artist",
+      "folder": "planeo-studio/d27f1bf97176"
+    },
+    {
+      "address": "t17",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Kiln lead",
+      "folder": "planeo-studio/83d2449d8aac"
+    },
+    {
+      "address": "t18",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Gallery curator",
+      "folder": "planeo-studio/cb3b79bf94f4"
+    },
+    {
+      "address": "t19",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    }
+  ],
+  "owned": [
+    {
+      "address": "t1",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Human review",
+      "folder": "planeo-vote/project"
+    },
+    {
+      "address": "t2",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-vote / Distinguished Engineer",
+      "folder": "planeo-vote/1f5a5d1b6b4b"
+    },
+    {
+      "address": "t3",
+      "agent": "planeo-fixture",
+      "status": "done",
+      "state": "live",
+      "where": "planeo-vote / Principal Engineer",
+      "folder": "planeo-vote/41e6b74ad7bd"
+    },
+    {
+      "address": "t4",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    },
+    {
+      "address": "t5",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / Docker",
+      "folder": "planeo-vote/aa09091d4f29"
+    },
+    {
+      "address": "t6",
+      "agent": "planeo-fixture",
+      "status": "blocked",
+      "state": "live",
+      "where": "planeo-vote / GitHub",
+      "folder": "planeo-vote/e0f7eb89034c"
+    },
+    {
+      "address": "t7",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-farm / Human review",
+      "folder": "planeo-farm/project"
+    },
+    {
+      "address": "t8",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Farm manager",
+      "folder": "planeo-farm/1e4fad55a10b"
+    },
+    {
+      "address": "t9",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Herd records",
+      "folder": "planeo-farm/cc70f26953dd"
+    },
+    {
+      "address": "t10",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Weigh station",
+      "folder": "planeo-farm/9d519286f84d"
+    },
+    {
+      "address": "t11",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Movement lead",
+      "folder": "planeo-farm/2130ee9550c0"
+    },
+    {
+      "address": "t12",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-farm / Sales & accounts",
+      "folder": "planeo-farm/a9bae81aabef"
+    },
+    {
+      "address": "t13",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-studio / Human review",
+      "folder": "planeo-studio/project"
+    },
+    {
+      "address": "t14",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Studio lead",
+      "folder": "planeo-studio/89a7e4335efe"
+    },
+    {
+      "address": "t15",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Sketch artist",
+      "folder": "planeo-studio/10690ad7d842"
+    },
+    {
+      "address": "t16",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Porcelain artist",
+      "folder": "planeo-studio/d27f1bf97176"
+    },
+    {
+      "address": "t17",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Kiln lead",
+      "folder": "planeo-studio/83d2449d8aac"
+    },
+    {
+      "address": "t18",
+      "agent": "planeo-fixture",
+      "status": "idle",
+      "state": "live",
+      "where": "planeo-studio / Gallery curator",
+      "folder": "planeo-studio/cb3b79bf94f4"
+    },
+    {
+      "address": "t19",
+      "agent": "bash",
+      "status": null,
+      "state": "live",
+      "where": "planeo-vote / Kubernetes",
+      "folder": "planeo-vote/cd75eb055870"
+    }
+  ]
+}

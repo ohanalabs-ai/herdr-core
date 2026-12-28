@@ -1,0 +1,9 @@
+[
+  {"org":"example.invalid","crew":"vote","id":"RS08","source":"sbom-31","date":"2026-12-01","result":"observed"},
+  {"org":"example.invalid","crew":"vote","id":"RS24","source":"score-3","date":"2026-10-01","result":"observed"},
+  {"org":"example.invalid","crew":"vote","id":"RS31","source":"policy-5","date":"2026-12-02","result":"gap"},
+  {"org":"example.invalid","crew":"vote","id":"RS36","source":"grant-8","date":"2026-12-03","result":"observed"},
+  {"org":"example.invalid","crew":"vote","id":"RS36","source":"grant-9","date":"2026-12-03","result":"gap"},
+  {"org":"example.invalid","crew":"boutique","id":"RS24","source":"score-7","date":"2026-12-02","result":"observed"},
+  {"org":"another.invalid","crew":"vote","id":"RS31","source":"tenant-5","date":"2026-12-06","result":"observed"}
+]

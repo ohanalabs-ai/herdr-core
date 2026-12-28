@@ -1,0 +1,8 @@
+mcp 1.29.0
+PASS stdio farm 2025-11-25 initialize ping list read deny
+PASS streamable-http farm 2025-11-25 initialize ping list read deny
+PASS stdio art 2025-11-25 initialize ping list read deny
+PASS streamable-http art 2025-11-25 initialize ping list read deny
+PASS stdio engineering 2025-11-25 initialize ping list read deny
+PASS streamable-http engineering 2025-11-25 initialize ping list read deny
+PASS actor-adapter-loopback farm 2025-11-25 initialize ping list read deny

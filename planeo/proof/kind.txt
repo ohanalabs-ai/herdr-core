@@ -1,0 +1,25 @@
+kagent binary digest OK
+Configuration is valid
+Pulled: ghcr.io/kagent-dev/kagent/helm/kagent-crds:1.0.2
+Digest: sha256:833a8fc697860b6e6fd716014623c1baa18061d548f9077bd5cba8d301b91494
+Pulled: ghcr.io/kagent-dev/substrate/helm/substrate-crds:1.1.0-rc.5
+Digest: sha256:860ebf4fd846a753de1fce781b396275a5d5b32c118cbcaaf623800299becfea
+Pulled: ghcr.io/kagent-dev/substrate/helm/substrate-podcert:1.1.0-rc.5
+Digest: sha256:b65ac924aaf1316685e494a2b908d14f8f557af22e764c9c3eafdf6261fb3b66
+Pulled: ghcr.io/kagent-dev/substrate/helm/substrate-atelet:1.1.0-rc.5
+Digest: sha256:5d6202c7471b5974690719f65b7ec12505602fe57fdcc6fd8f7985edb8b2c856
+Pulled: ghcr.io/kagent-dev/substrate/helm/substrate:1.1.0-rc.5
+Digest: sha256:c4a898578a9f86153865192c5c6f2d9f24d2c12f5cfef9190b106e4a8e13a810
+Pulled: ghcr.io/kagent-dev/kagent/helm/kagent:1.0.2
+Digest: sha256:fa4f1f0be55258ceae7d7d31457cb9ac817c7b81dd74e54ecc3237a0694e2423
+kagent-crds 8 objects
+substrate-crds 3 objects
+substrate-podcert 6 objects
+substrate-atelet 7 objects
+substrate 52 objects
+kagent 29 objects
+PASS 105 chart objects, 23 lab objects, 14 CR schema checks
+PASS 11 native Kubernetes object schema checks
+Live startup on the rootless Cloud host
+using docker due to KIND_EXPERIMENTAL_PROVIDER
+ERROR: failed to create cluster: running kind with rootless provider requires setting systemd property "Delegate=yes", see https://kind.sigs.k8s.io/docs/user/rootless/
