@@ -1,0 +1,61 @@
+namespace scope_lab
+
+// IDs 0,1,2 map to farm, studio and Vote. 3 denotes an unknown role or tool.
+// Record 0 exists, 1 is absent. Each launch grants just one subject.
+fn permits(tenant: u64, role: u64, selected: u64, tool: u64, asked: u64) -> bool {
+    tenant < 3 && role == tenant && tool == tenant && selected == 0 && asked == selected
+}
+
+test "enumerate the finite role tool and record matrix" {
+    let count: u64 = 0
+    let allowed: u64 = 0
+    while count < 192 {
+        let tenant = count / 64
+        let role = (count / 16) % 4
+        let selected = (count / 8) % 2
+        let tool = (count / 2) % 4
+        let asked = count % 2
+        let ok = permits(tenant, role, selected, tool, asked)
+        assert ok == (count == 0 || count == 82 || count == 164)
+        if ok { allowed += 1 }
+        count += 1
+    }
+    assert allowed == 3
+}
+
+test "unknown tenant cannot authorize itself" {
+    assert !permits(3, 3, 0, 3, 0)
+}
+
+pub fn main() {}
+
+// A prospective one-shot authorization state machine. Terminal states stay closed.
+// Events 0..4 are issue, read, revoke, expire and replay. This is a design test.
+fn next_state(state: u64, event: u64) -> u64 {
+    if state == 0 && event == 0 { return 1 }
+    if state == 1 && event == 2 { return 2 }
+    if state == 1 && event == 3 { return 3 }
+    state
+}
+
+test "all five event histories of length five keep closed grants closed" {
+    let history: u64 = 0
+    while history < 3125 {
+        let events = history
+        let state: u64 = 0
+        let closed = false
+        let i: u64 = 0
+        while i < 5 {
+            let event = events % 5
+            let releases = state == 1 && event == 1
+            if closed { assert !releases }
+            if event == 4 { assert !releases }
+            state = next_state(state, event)
+            if state == 2 || state == 3 { closed = true }
+            if closed { assert state != 1 }
+            events = events / 5
+            i += 1
+        }
+        history += 1
+    }
+}
